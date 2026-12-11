@@ -1,0 +1,29 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationBarTitleText": "我的读书笔记"
+      }
+    },
+    {
+      "path": "pages/detail/detail",
+      "style": {
+        "navigationBarTitleText": "笔记详情"
+      }
+    },
+    {
+      "path": "pages/form/form",
+      "style": {
+        "navigationBarTitleText": "读书笔记"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "我的读书笔记",
+    "navigationBarBackgroundColor": "#101A31",
+    "backgroundColor": "#F4F1EA"
+  },
+  "uniIdRouter": {}
+}
